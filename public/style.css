@@ -1,0 +1,46 @@
+:root {
+  --bg: #0f1419;
+  --card: #161d24;
+  --text: #d6dde4;
+  --muted: #8b98a5;
+  --accent: #4fd1a5;
+  --line: #26313b;
+  --mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg:#f6f8fa; --card:#fff; --text:#1f2328; --muted:#59636e; --accent:#0a7d5a; --line:#d8dee4; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.6 var(--sans);
+}
+main { max-width: 760px; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+header { margin-bottom: 2.5rem; }
+.prompt { font-family: var(--mono); color: var(--accent); font-size: .9rem; margin: 0 0 .5rem; }
+h1 { font-size: 2.2rem; margin: 0; letter-spacing: -.02em; }
+.subtitle { color: var(--muted); margin: .25rem 0 1rem; font-family: var(--mono); font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; }
+.links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: 0; list-style: none; margin: 0; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+section { margin-top: 2.25rem; }
+h2 {
+  font-family: var(--mono); font-size: .95rem; color: var(--accent);
+  text-transform: uppercase; letter-spacing: .08em;
+  border-bottom: 1px solid var(--line); padding-bottom: .4rem; margin-bottom: 1rem;
+}
+h2::before { content: "## "; color: var(--muted); }
+.item { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1rem 1.25rem; margin-bottom: 1rem; }
+.item h3 { margin: 0; font-size: 1.05rem; }
+.meta { color: var(--muted); font-size: .85rem; font-family: var(--mono); margin: .15rem 0 .6rem; }
+.item ul { margin: 0; padding-left: 1.1rem; }
+.item li { margin-bottom: .35rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+.tags li { font-family: var(--mono); font-size: .8rem; border: 1px solid var(--line); border-radius: 999px; padding: .2rem .7rem; background: var(--card); }
+footer { margin-top: 3rem; color: var(--muted); font-size: .8rem; font-family: var(--mono); }
+@media print {
+  body { background: #fff; color: #000; }
+  .item { border: none; padding: 0; }
+  a { color: #000; }
+}
