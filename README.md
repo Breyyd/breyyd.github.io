@@ -1,6 +1,6 @@
 # Currículo — GitHub Pages
 
-Site pessoal de currículo, usado também como laboratório de infra (CI/CD, DNS, TLS).
+Site pessoal de currículo, usado também como aprendizado de infra (CI/CD, DNS, TLS).
 
 ## Fase 1 — HTML puro no GitHub Pages (você está aqui)
 - Repositório: `breyyd.github.io` (público)
